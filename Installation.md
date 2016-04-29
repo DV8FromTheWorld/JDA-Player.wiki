@@ -6,6 +6,8 @@ First of all you have to import the latest JDA-Player build, you can choose betw
 
 ## Imports
 
+*Please note that you have to fill in the corresponding version of each project if you choose Gradle/Maven below.*
+
 Gradle:
 ```groovy
 repositories {
@@ -13,8 +15,8 @@ repositories {
 }
 
 dependencies {
-    compile 'net.dv8tion:jda-player:0.2.1_1'
-    compile 'net.dv8tion:JDA:2.0.0_251'
+    compile 'net.dv8tion:jda-player:X.X.X_XXX'
+    compile 'net.dv8tion:JDA:Y.Y.Y_YYY'
 }
 ```
 
@@ -23,12 +25,12 @@ Maven:
 <dependency>
     <groupId>net.dv8tion</groupId>
     <artifactId>jda-player</artifactId>
-    <version>0.2.1_1</version>
+    <version>X.X.X_XXX</version>
 </dependency>
 <dependency>
     <groupId>net.dv8tion</groupId>
     <artifactId>JDA</artifactId>
-    <version>2.0.0_251</version>
+    <version>Y.Y.Y_YYY</version>
 </dependency>
 
 <repository>
@@ -53,7 +55,10 @@ For that you have to make sure that you have the correct version of youtube-dl:
 You can get youtube-dl [HERE](https://rg3.github.io/youtube-dl/download.html).<br/>
 For youtube-dl to work, you also need to install python itself (linux should have it preinstalled): [Python Website](https://www.python.org/)
 
-[FFmpeg and FFprobe](https://ffmpeg.zeranoe.com/builds/) are also very important dependencies of which you need the **static version** for your individual OS.
+[FFmpeg and FFprobe](https://ffmpeg.org/) are also very important dependencies of which you need the **static version** for your individual OS.
+* [Windows](https://ffmpeg.zeranoe.com/builds/)
+* [OS X](http://www.ffmpegmac.net/)
+* [Linux](http://johnvansickle.com/ffmpeg/)
 
 ## Resulting folder
 
