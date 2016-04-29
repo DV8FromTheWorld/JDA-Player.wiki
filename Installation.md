@@ -1,6 +1,10 @@
 # Installation
 
+JDA-Player requires multiple utilities and imports both in your java project and in your root folder after you build it.
+First of all you have to import the latest JDA-Player build, you can choose between Gradle, Maven or a common jar.
 
+
+## Imports
 
 Gradle:
 ```groovy
@@ -38,7 +42,16 @@ Jar:
 [Download Project](http://ci.dv8tion.net/job/JDA-Player/)
 
 
-## Important
+## External dependencies
 
-For Youtube-dl: **DON'T DOWNLOAD THE WINDOW EXE, click on the big version number download!**
+JDA-Player utilizes a python **script** called youtube-dl to download audio sources from youtube or soundcloud.
+For that you have to make sure that you have the correct version of youtube-dl:
+
+**DON'T DOWNLOAD THE WINDOW EXE, click on the big version number download!**
 ![](http://i.imgur.com/8SFahXv.png)
+
+[FFmpeg and FFprobe](https://ffmpeg.zeranoe.com/builds/) are also very important dependencies of which you need the **static version** for your individual OS.
+
+## Resulting folder
+
+![](http://i.imgur.com/aVoQBVq.png)
