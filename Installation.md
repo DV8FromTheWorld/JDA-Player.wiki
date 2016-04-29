@@ -8,7 +8,7 @@ Maven:
 <dependency>
     <groupId>net.dv8tion</groupId>
     <artifactId>jda-player</artifactId>
-    <version>X.X.X_XXX</version>
+    <version>0.2.1_1</version>
 </dependency>
 
 <repository>
@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    compile 'net.dv8tion:jda-player:X.X.X_XXX'
-    compile 'net.dv8tion:JDA:Y.Y.Y_YYY'
+    compile 'net.dv8tion:jda-player:0.2.1_1'
+    compile 'net.dv8tion:JDA:2.0.0_251'
 }
 ```
