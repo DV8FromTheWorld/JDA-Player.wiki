@@ -1,5 +1,10 @@
 # Installation
 
+## Important
+
+For Youtube-dl: **DON'T DOWNLOAD THE WINDOW EXE, click on the big version number download!**
+![](http://i.imgur.com/8SFahXv.png)
+
 Jar:
 [Download Project](http://ci.dv8tion.net/job/JDA-Player/)
 
