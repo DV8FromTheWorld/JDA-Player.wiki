@@ -48,7 +48,10 @@ JDA-Player utilizes a python **script** called youtube-dl to download audio sour
 For that you have to make sure that you have the correct version of youtube-dl:
 
 **DON'T DOWNLOAD THE WINDOW EXE, click on the big version number download!**
-![](http://i.imgur.com/8SFahXv.png)
+![Correct Download](http://i.imgur.com/8SFahXv.png)
+
+You can get youtube-dl [HERE](https://rg3.github.io/youtube-dl/download.html).<br/>
+For youtube-dl to work, you also need to install python itself (linux should have it preinstalled): [Python Website](https://www.python.org/)
 
 [FFmpeg and FFprobe](https://ffmpeg.zeranoe.com/builds/) are also very important dependencies of which you need the **static version** for your individual OS.
 
