@@ -49,7 +49,7 @@ Jar:
 JDA-Player utilizes a python **script** called youtube-dl to download audio sources from youtube or soundcloud.
 For that you have to make sure that you have the correct version of youtube-dl:
 
-**DON'T DOWNLOAD THE WINDOW EXE, click on the big version number download!**
+**DON'T DOWNLOAD THE WINDOWS EXE, click on the big version number download!**
 ![Correct Download](http://i.imgur.com/8SFahXv.png)
 
 You can get youtube-dl [HERE](https://rg3.github.io/youtube-dl/download.html).<br/>
