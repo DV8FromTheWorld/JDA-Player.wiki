@@ -8,6 +8,8 @@ First of all you have to import the latest JDA-Player build, you can choose betw
 
 *Please note that you have to fill in the corresponding version of each project if you choose Gradle/Maven below.*
 
+### JDA
+
 Gradle:
 ```groovy
 repositories {
@@ -22,22 +24,72 @@ dependencies {
 
 Maven:
 ```xml
-<dependency>
-    <groupId>net.dv8tion</groupId>
-    <artifactId>jda-player</artifactId>
-    <version>X.X.X_XXX</version>
-</dependency>
-<dependency>
-    <groupId>net.dv8tion</groupId>
-    <artifactId>JDA</artifactId>
-    <version>Y.Y.Y_YYY</version>
-</dependency>
+<dependencies>
+    <dependency>
+        <groupId>net.dv8tion</groupId>
+        <artifactId>jda-player</artifactId>
+        <version>X.X.X_XXX</version>
+    </dependency>
+    <dependency>
+        <groupId>net.dv8tion</groupId>
+        <artifactId>JDA</artifactId>
+        <version>Y.Y.Y_YYY</version>
+    </dependency>
+</dependencies>
 
-<repository>
-    <id>jcenter</id>
-    <name>jcenter-bintray</name>
-    <url>http://jcenter.bintray.com</url>
-</repository>
+<repositories>
+    <repository>
+        <id>jcenter</id>
+        <name>jcenter-bintray</name>
+        <url>http://jcenter.bintray.com</url>
+    </repository>
+</repositories>
+```
+
+### Discord4J
+
+Gradle:
+```groovy
+repositories {
+    jcenter()
+    maven {
+         url 'https://jitpack.io'
+    }
+}
+
+dependencies {
+    compile 'net.dv8tion:d4j-player:X.X.X_XXX'
+    compile "com.github.austinv11:Discord4j:X.X.X"
+}
+```
+
+Maven:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>net.dv8tion</groupId>
+        <artifactId>d4j-player</artifactId>
+        <version>X.X.X_XXX</version>
+    </dependency>
+    <dependency>
+        <groupId>om.github.austinv11</groupId>
+        <artifactId>Discord4j</artifactId>
+        <version>Y.Y.Y_YYY</version>
+    </dependency>
+</dependencies>
+
+<repositories>
+    <repository>
+        <id>jcenter</id>
+        <name>jcenter-bintray</name>
+        <url>http://jcenter.bintray.com</url>
+    </repository>
+    <repository>
+        <id>jitpack</id>
+        <name>jitpack-center/name>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 ```
 
 Jar:
