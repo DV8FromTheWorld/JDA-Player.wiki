@@ -72,7 +72,7 @@ Maven:
         <version>X.X.X_XXX</version>
     </dependency>
     <dependency>
-        <groupId>om.github.austinv11</groupId>
+        <groupId>com.github.austinv11</groupId>
         <artifactId>Discord4j</artifactId>
         <version>Y.Y.Y_YYY</version>
     </dependency>
