@@ -86,7 +86,7 @@ Maven:
     </repository>
     <repository>
         <id>jitpack</id>
-        <name>jitpack-center/name>
+        <name>jitpack-center</name>
         <url>https://jitpack.io</url>
     </repository>
 </repositories>
